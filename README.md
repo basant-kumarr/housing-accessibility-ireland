@@ -4,11 +4,11 @@
   <img src="docs/images/hero.webp" width="100%" alt="Housing Accessibility: client consultancy for Age Friendly Ireland. Households affected projected from 16.94 percent in 2022 to 22.35 percent in 2050, about 580,000 people. Artwork from the portfolio: an older couple on a bench by a river, beside signs for health services, public transport, accessible cities and community inclusion.">
 </p>
 
-**How many Irish households will include someone who struggles with stairs, and what should national policy do about it?**
+**How many Irish households will include someone with difficulty walking, climbing stairs, reaching, lifting or carrying, and what should national policy do about it?**
 
 MSc Business Analytics consultancy project, Maynooth University · CSO Census 2022 · population projections to 2050 · international policy benchmarking
 
-[**Live dashboard: The Rising Step**](https://age-friendly-ireland.netlify.app/) · [Dashboard source](https://github.com/basant-kumarr/ireland-stair-accessibility-dashboard) · [Portfolio](https://basant-kumar.netlify.app/)
+[**Case study**](https://basant-kumar.netlify.app/age-friendly-ireland.html) · [Dashboard source](https://github.com/basant-kumarr/ireland-stair-accessibility-dashboard) · [Portfolio](https://basant-kumar.netlify.app/)
 
 
 ---
@@ -19,7 +19,7 @@ MSc Business Analytics consultancy project, Maynooth University · CSO Census 20
 
 ## The problem
 
-Homes built around stairs become harder to live in as residents lose mobility. Age Friendly Ireland needed a defensible, data-driven estimate of the share of Irish households affected by stair-related mobility difficulty today and in future decades, to inform housing policy, universal design standards and adaptation planning.
+Homes built around stairs become harder to live in as residents lose mobility. Age Friendly Ireland needed a defensible, data-driven estimate of the share of Irish households with someone who has difficulty with basic physical activities, including climbing stairs, today and in future decades, to inform housing policy, universal design standards and adaptation planning.
 
 ## Objective
 
@@ -29,12 +29,18 @@ Homes built around stairs become harder to live in as residents lose mobility. A
 
 ## My contribution
 
-Four-person team (Basant Kumar, Abhijit Kumar, Pallavi Kethi Reddy, Shanjai Chinnamma Reddy). My role was **Business Analytics Consultant**:
+Four-person team (Basant Kumar, Abhijit Kumar, Pallavi Kethi Reddy, Shanjai Chinnamma Reddy).
 
-- Chose the projection method: prevalence × projection, rather than time-series forecasting or microsimulation.
-- Built [The Rising Step](https://age-friendly-ireland.netlify.app/), the interactive dashboard that presents the projection, its assumptions and its limitations.
+**My part**
 
-International benchmarking, the recommendations and the executive presentation to the client were team work.
+- **Comparative evidence base:** structured the evidence from global studies, through the EU context (Eurostat and EU policy reports) and three comparator countries, Australia, Sweden and Denmark, to Ireland.
+- **Definitions:** identified where the Census Q15(c) question and Eurostat measures differ, and aligned them so the countries were compared on a consistent basis, presenting results as comparable scenarios rather than forced exact matches.
+- **Individual consulting report** for the engagement (module MI6274).
+- **[The Rising Step](https://github.com/basant-kumarr/ireland-stair-accessibility-dashboard):** published the public dashboard of the team's results, with method and limitations sections.
+
+**Team work:** problem framing, data preparation and the projection model; the literature review; a separate Power BI dashboard; the five recommendations and the executive presentation to the client.
+
+Case study: [basant-kumar.netlify.app/age-friendly-ireland.html](https://basant-kumar.netlify.app/age-friendly-ireland.html)
 
 ## How it works
 
@@ -51,17 +57,17 @@ International benchmarking, the recommendations and the executive presentation t
 ## Results
 
 <p align="center">
-  <img src="docs/images/projection.webp" width="100%" alt="Two bar charts. Share of Irish households affected: 16.94 percent observed in 2022, then projected 18.20 percent in 2030, 20.16 percent in 2040 and 22.35 percent in 2050. People affected: 349,155 in 2022, then 413,487, 493,297 and 579,817.">
+  <img src="docs/images/projection.webp" width="100%" alt="Two bar charts. Share of Irish households with an affected member: 16.94 percent in 2022, modelled from the Census count, then projected 18.20 percent in 2030, 20.16 percent in 2040 and 22.35 percent in 2050. People affected: 349,155 in 2022, then 413,487, 493,297 and 579,817.">
 </p>
 
 | Year | Households affected | People affected |
 |---|---|---|
-| 2022 (Census, observed) | 16.94% | 349,155 |
+| 2022 (households modelled; people from the Census count) | 16.94% | 349,155 |
 | 2030 (projected) | 18.20% | 413,487 |
 | 2040 (projected) | 20.16% | 493,297 |
 | 2050 (projected) | 22.35% | 579,817 |
 
-- By 2050, more than **one in five** Irish households are projected to include someone with stair-related difficulty.
+- By 2050, more than **one in five** Irish households are projected to include someone with difficulty in basic physical activities such as walking or climbing stairs.
 - Adults aged **65 and over** account for almost all of the projected growth.
 - Older women report higher prevalence than older men in every age band.
 - The team's client summary also estimated **more than 100,000 additional affected households** by 2050 if policy does not change.
@@ -69,7 +75,7 @@ International benchmarking, the recommendations and the executive presentation t
 ### The Rising Step dashboard
 
 <p align="center">
-  <img src="docs/images/dashboard.webp" width="100%" alt="Screenshot of The Rising Step dashboard. Headline: by 2050, more than one in five Irish households are projected to include someone experiencing stair-related mobility difficulty. Key figures: 22.35 percent of households, 580 thousand people, 66 percent growth since 2022, with a bar chart rising from 16.94 percent in 2022 to 22.35 percent in 2050.">
+  <img src="docs/images/dashboard.webp" width="100%" alt="Screenshot of The Rising Step dashboard. Headline: by 2050, more than one in five Irish households are projected to include someone with difficulty in basic physical activities such as walking or climbing stairs. Key figures: 22.35 percent of households, 580 thousand people, 66 percent growth since 2022, with a bar chart rising from 16.94 percent in 2022 to 22.35 percent in 2050.">
 </p>
 
 ## International policy benchmarking
@@ -108,6 +114,9 @@ International benchmarking, the recommendations and the executive presentation t
 - Household composition is fixed at the 2022 distribution.
 - No county-level breakdown, because CSO prevalence data is not published at that resolution.
 - These are scenario projections, not certain outcomes.
+- Census question Q15(c) covers walking, climbing stairs, reaching, lifting or carrying; there is no stairs-only Census measure, so every figure is broader than stairs alone.
+- Household shares are modelled: each person is treated as equally likely to be affected, with a fixed household-size mix.
+- The 2022 rate uses the projection series' 2022 population (5,183,966) rather than the Census count (5,149,139), a difference of about 0.1 percentage points on the 2022 household share.
 
 ## Repository contents
 
