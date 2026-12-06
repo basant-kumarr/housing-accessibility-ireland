@@ -8,7 +8,7 @@
 
 MSc Business Analytics consultancy project, Maynooth University · CSO Census 2022 · population projections to 2050 · international policy benchmarking
 
-[**Live dashboard: The Rising Step**](https://age-friendly-ireland.netlify.app/) · [Dashboard source](https://github.com/basant-kumarr/ireland-stair-accessibility-dashboard) · [Portfolio](https://basant-kumar.netlify.app/)
+[**Case study**](https://basant-kumar.netlify.app/age-friendly-ireland.html) · [Dashboard source](https://github.com/basant-kumarr/ireland-stair-accessibility-dashboard) · [Portfolio](https://basant-kumar.netlify.app/)
 
 
 ---
