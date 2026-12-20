@@ -1,7 +1,7 @@
 # Housing Accessibility in Ireland: a client project for Age Friendly Ireland
 
 <p align="center">
-  <img src="docs/images/hero.webp" width="100%" alt="Housing Accessibility: client consultancy for Age Friendly Ireland. Households affected projected from 16.94 percent in 2022 to 22.35 percent in 2050, about 580,000 people. Artwork from the portfolio: an older couple on a bench by a river, beside signs for health services, public transport, accessible cities and community inclusion.">
+  <img src="docs/images/hero.webp" width="100%" alt="Housing Accessibility: client consultancy for Age Friendly Ireland. Households affected projected from 16.94 percent in 2022 to 22.35 percent in 2050, and 349,155 people who reported the difficulty in Census 2022. Artwork from the portfolio: an older couple on a bench by a river, beside signs for health services, public transport, accessible cities and community inclusion.">
 </p>
 
 **How many Irish households will include someone with difficulty walking, climbing stairs, reaching, lifting or carrying, and what should national policy do about it?**
@@ -57,15 +57,17 @@ Case study: [basant-kumar.netlify.app/age-friendly-ireland.html](https://basant-
 ## Results
 
 <p align="center">
-  <img src="docs/images/projection.webp" width="100%" alt="Two bar charts. Share of Irish households with an affected member: 16.94 percent in 2022, modelled from the Census count, then projected 18.20 percent in 2030, 20.16 percent in 2040 and 22.35 percent in 2050. People affected: 349,155 in 2022, then 413,487, 493,297 and 579,817.">
+  <img src="docs/images/projection.webp" width="100%" alt="Two bar charts. Share of Irish households with an affected member, the team's modelled estimate: 16.94 percent in 2022, then projected 18.20 percent in 2030, 20.16 percent in 2040 and 22.35 percent in 2050. People with Q15(c) difficulty in Census 2022 by age band: 2,166 aged 0 to 3, 160,249 aged 4 to 64 and 186,740 aged 65 and over, 349,155 in total.">
 </p>
 
-| Year | Households affected | People affected |
-|---|---|---|
-| 2022 (households modelled; people from the Census count) | 16.94% | 349,155 |
-| 2030 (projected) | 18.20% | 413,487 |
-| 2040 (projected) | 20.16% | 493,297 |
-| 2050 (projected) | 22.35% | 579,817 |
+| Year | Households with an affected member |
+|---|---|
+| 2022 (modelled from the Census count of 349,155 people) | 16.94% |
+| 2030 (projected) | 18.20% |
+| 2040 (projected) | 20.16% |
+| 2050 (projected) | 22.35% |
+
+Projected counts of people for 2030 to 2050 are held back until they are reconciled with the original coursework data.
 
 - By 2050, more than **one in five** Irish households are projected to include someone with difficulty in basic physical activities such as walking or climbing stairs.
 - Adults aged **65 and over** account for almost all of the projected growth.
@@ -75,7 +77,7 @@ Case study: [basant-kumar.netlify.app/age-friendly-ireland.html](https://basant-
 ### The Rising Step dashboard
 
 <p align="center">
-  <img src="docs/images/dashboard.webp" width="100%" alt="Screenshot of The Rising Step dashboard. Headline: by 2050, more than one in five Irish households are projected to include someone with difficulty in basic physical activities such as walking or climbing stairs. Key figures: 22.35 percent of households, 580 thousand people, 66 percent growth since 2022, with a bar chart rising from 16.94 percent in 2022 to 22.35 percent in 2050.">
+  <img src="docs/images/dashboard.webp" width="100%" alt="Screenshot of The Rising Step dashboard. Headline: by 2050, more than one in five Irish households are projected to include someone with difficulty in basic physical activities such as walking or climbing stairs. Key figures: 22.35 percent of households by 2050, 349,155 people in Census 2022, and 16.94 percent of households in 2022 (modelled), with a bar chart rising from 16.94 percent in 2022 to 22.35 percent in 2050.">
 </p>
 
 ## International policy benchmarking
